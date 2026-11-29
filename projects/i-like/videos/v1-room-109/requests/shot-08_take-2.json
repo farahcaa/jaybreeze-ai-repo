@@ -1,0 +1,38 @@
+{
+  "submitted_at": "2026-11-29T05:35:45.877279+00:00",
+  "shot": {
+    "id": 8,
+    "song_start": 125.3,
+    "song_end": 130.4,
+    "lyric": "Baby I'm in Indy, it get crazy just where I live, I've been chasing money",
+    "prompt": "Back to the present: the rider weaves through chaotic, crowded neon streets past clubs and towering lit-up buildings, fisheye low angle close to the asphalt. Loose bills escape the duffel bag on his back and flutter behind him through the air. Surreal, overwhelming city energy.",
+    "references": [
+      "assets/images/Black Duffel Bag of Cash.png"
+    ],
+    "first_frame": null,
+    "take": null
+  },
+  "request": {
+    "model": "bytedance/seedance-2.0-mini",
+    "prompt": "Back to the present: the rider weaves through chaotic, crowded neon streets past clubs and towering lit-up buildings, fisheye low angle close to the asphalt. Loose bills escape the duffel bag on his back and flutter behind him through the air. Surreal, overwhelming city energy.\n\nOverall concept: A masked rider with a black duffel bag full of cash escapes a motel at night and races a black superbike through a neon city. Short flashbacks to an underground nightclub hint at why two men are hunting him. Never explain it; keep the audience guessing. The rider always looks the same: anonymous young man, black face covering, oversized black leather jacket, silver chains, black gloves, glossy black full-face helmet with a reflective visor when riding, black superbike with subtle purple accents.\n\nVisual style: Cinematic stylized realism, mature and gritty, deep shadows, neon red and purple lighting, 35mm film grain, exaggerated wide-angle and occasional fisheye lenses, rebellious rockstar energy. No text, no subtitles, no logos, no watermarks.",
+    "duration": 6,
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "generate_audio": false,
+    "input_references": [
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "<base64 image, 2614054 chars>"
+        }
+      }
+    ]
+  },
+  "job_id": "gen-vid-1795930546-NeWYak9gwPn4nJl5aW1u",
+  "status": "completed",
+  "usage": {
+    "cost": 0.45675,
+    "is_byok": false
+  },
+  "generation_id": "gen-vid-1795930546-NeWYak9gwPn4nJl5aW1u"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Song or idea name",
+  "song": "assets/audio/song.mp3",
+  "description": "What this project is for.",
+  "defaults": {
+    "model": "bytedance/seedance-2.0",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "generate_audio": false,
+    "style": "Overall look and feel shared by every video in this project",
+    "references": []
+  }
+}

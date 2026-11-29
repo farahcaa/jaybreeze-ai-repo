@@ -1,0 +1,39 @@
+{
+  "submitted_at": "2026-11-29T05:32:26.824038+00:00",
+  "shot": {
+    "id": 1,
+    "song_start": 111.1,
+    "song_end": 112.8,
+    "lyric": "(intro - 'Baby this ain't funny... make me mad' fading in)",
+    "prompt": "Extreme close-up, fast and urgent: black-gloved hands cram banded stacks of cash into the open black duffel bag on a rumpled motel bed, then yank the silver zipper shut in one motion. Flickering red neon light through the window blinds. Handheld, shallow depth of field. Sound: crisp rustling of cash bundles, heavy breathing, a loud zipper rip. No music, no voices.",
+    "generate_audio": true,
+    "keep_audio": true,
+    "references": [],
+    "first_frame": "assets/images/Black Duffel Bag of Cash.png",
+    "take": null
+  },
+  "request": {
+    "model": "bytedance/seedance-2.0-mini",
+    "prompt": "Extreme close-up, fast and urgent: black-gloved hands cram banded stacks of cash into the open black duffel bag on a rumpled motel bed, then yank the silver zipper shut in one motion. Flickering red neon light through the window blinds. Handheld, shallow depth of field. Sound: crisp rustling of cash bundles, heavy breathing, a loud zipper rip. No music, no voices.\n\nOverall concept: A masked rider with a black duffel bag full of cash escapes a motel at night and races a black superbike through a neon city. Short flashbacks to an underground nightclub hint at why two men are hunting him. Never explain it; keep the audience guessing. The rider always looks the same: anonymous young man, black face covering, oversized black leather jacket, silver chains, black gloves, glossy black full-face helmet with a reflective visor when riding, black superbike with subtle purple accents.\n\nVisual style: Cinematic stylized realism, mature and gritty, deep shadows, neon red and purple lighting, 35mm film grain, exaggerated wide-angle and occasional fisheye lenses, rebellious rockstar energy. No text, no subtitles, no logos, no watermarks.",
+    "duration": 4,
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "generate_audio": true,
+    "frame_images": [
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "<base64 image, 2614054 chars>"
+        },
+        "frame_type": "first_frame"
+      }
+    ]
+  },
+  "job_id": "gen-vid-1795930347-Mxh0amGz3gjcDMoJWD9d",
+  "status": "completed",
+  "usage": {
+    "cost": 0.307475,
+    "is_byok": false
+  },
+  "generation_id": "gen-vid-1795930347-Mxh0amGz3gjcDMoJWD9d"
+}

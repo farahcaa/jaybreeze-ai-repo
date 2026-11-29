@@ -1,0 +1,168 @@
+{
+  "title": "v1 - Room 109",
+  "concept": "A masked rider with a black duffel bag full of cash escapes a motel at night and races a black superbike through a neon city. Short flashbacks to an underground nightclub hint at why two men are hunting him. Never explain it; keep the audience guessing. The rider always looks the same: anonymous young man, black face covering, oversized black leather jacket, silver chains, black gloves, glossy black full-face helmet with a reflective visor when riding, black superbike with subtle purple accents.",
+  "notes": [
+    "Timeline: 1:51.1-2:26.5 of the master (111.1-146.5s, ~35s). 1:51.1-1:54.4 is a sound-effects intro while the song fades in under 'Baby this ain't funny... make me mad'. The drop at 1:54.4 is the last 'I like money...' and the rockstar part starts at 1:57.8.",
+    "Timings come from timestamps.py (Whisper word timestamps) and are within a few tenths of a second. Full transcript: assets/audio/lyrics-90-147.json.",
+    "The model's minimum clip length is 4s. Shots shorter than that are generated at 4s and merge.py cuts them down (use trim_start to pick a later part).",
+    "Motorcycle = present. Nightclub = flashback. The silver ring links the man at the motel door to the man in the club.",
+    "References: the two images in assets/images are used where they appear. The duffel bag image is the first frame of shot 1 and keeps the bag consistent in shots 4, 8, 11 and 12. The corridor image is the first frame of shot 2 and keeps the two men consistent in shots 7, 10 and 11. Everything else (rider, bike, club, women, skyline) is invented from the prompt text. Main character always wears a black face covering. Never use the real artist's likeness."
+  ],
+  "defaults": {
+    "song_fade_in": 3
+  },
+  "references": [],
+  "shots": [
+    {
+      "id": 1,
+      "song_start": 111.1,
+      "song_end": 112.8,
+      "lyric": "(intro - 'Baby this ain't funny... make me mad' fading in)",
+      "prompt": "Extreme close-up, fast and urgent: black-gloved hands cram banded stacks of cash into the open black duffel bag on a rumpled motel bed, then yank the silver zipper shut in one motion. Flickering red neon light through the window blinds. Handheld, shallow depth of field. Sound: crisp rustling of cash bundles, heavy breathing, a loud zipper rip. No music, no voices.",
+      "generate_audio": true,
+      "keep_audio": true,
+      "references": [],
+      "first_frame": "assets/images/Black Duffel Bag of Cash.png",
+      "trim_start": 2.3,
+      "take": null
+    },
+    {
+      "id": 2,
+      "song_start": 112.8,
+      "song_end": 113.6,
+      "lyric": "(intro - '...make me mad')",
+      "prompt": "Long dim hotel corridor with red lampshades and red patterned carpet. At the far end two men in black jackets stand at a door; one pounds on it hard with his fist while the other looks back down the hallway. The camera rushes fast down the corridor toward them. Sound: three loud aggressive door knocks echoing down the hall. No music, no voices.",
+      "generate_audio": true,
+      "keep_audio": true,
+      "references": [],
+      "first_frame": "assets/images/Crimson Corridor Enforcers.png",
+      "trim_start": 3.2,
+      "take": null
+    },
+    {
+      "id": 3,
+      "song_start": 113.6,
+      "song_end": 114.4,
+      "lyric": "(intro - into the drop)",
+      "prompt": "Inside the motel room: the masked man snatches a glossy black full-face motorcycle helmet off the bedside table and turns toward an open window, curtains blowing, red and blue police-style light sweeping the wall. Quick whip-pan. Sound: helmet scraping off the table, then a motorcycle engine firing up. No music, no voices.",
+      "generate_audio": true,
+      "keep_audio": true,
+      "references": [],
+      "first_frame": null,
+      "take": null
+    },
+    {
+      "id": 4,
+      "song_start": 114.4,
+      "song_end": 117.8,
+      "lyric": "I like money and I like ... from the back",
+      "prompt": "Hard cut outside: the rider in the black helmet, duffel bag strapped across his back, on a black superbike in a rain-slick motel parking lot under red neon. Extreme low angle on the rear tire spinning and smoking, then the bike launches out of the lot toward the camera and past it.",
+      "references": [
+        "assets/images/Black Duffel Bag of Cash.png"
+      ],
+      "first_frame": null,
+      "take": null
+    },
+    {
+      "id": 5,
+      "song_start": 117.8,
+      "song_end": 121.8,
+      "lyric": "I like when she kiss me and I nut all on her eyelid  <- rockstar transition",
+      "prompt": "The rider tears through a neon city at night. Aggressive, fast camera: tracking shot alongside the bike, streetlights stretching into colored light trails, quick push into the reflective helmet visor showing the city whipping past. Energy building.",
+      "references": [],
+      "first_frame": null,
+      "take": null
+    },
+    {
+      "id": 6,
+      "song_start": 121.8,
+      "song_end": 123.6,
+      "lyric": "I like when your bitch around me...",
+      "prompt": "Flashback. Underground luxury nightclub drenched in red and purple light, packed crowd moving. The masked man (black face covering, leather jacket, silver chains) stands relaxed and in control in the middle of the floor. A stunning woman beside him leans in close, clearly into him. Slow push-in, slightly dreamlike.",
+      "references": [],
+      "first_frame": null,
+      "take": null
+    },
+    {
+      "id": 7,
+      "song_start": 123.6,
+      "song_end": 125.3,
+      "lyric": "...you feel like the side man",
+      "prompt": "Extreme close-up of a man's eyes across the nightclub, half his face in shadow, staring with jealousy. He gives a subtle nod to someone off-screen. Cut low to his hand on the bar: the same chunky silver ring. Red and purple club light.",
+      "references": [
+        "assets/images/Crimson Corridor Enforcers.png"
+      ],
+      "first_frame": null,
+      "take": null
+    },
+    {
+      "id": 8,
+      "song_start": 125.3,
+      "song_end": 130.4,
+      "lyric": "Baby I'm in Indy, it get crazy just where I live, I've been chasing money",
+      "prompt": "Back to the present: the rider weaves through chaotic, crowded neon streets past clubs and towering lit-up buildings, fisheye low angle close to the asphalt. Loose bills escape the duffel bag on his back and flutter behind him through the air. Surreal, overwhelming city energy.",
+      "references": [
+        "assets/images/Black Duffel Bag of Cash.png"
+      ],
+      "first_frame": null,
+      "take": null
+    },
+    {
+      "id": 9,
+      "song_start": 130.4,
+      "song_end": 134.1,
+      "lyric": "got my eyes on the horizon (the hum swells)",
+      "prompt": "The hero shot. The bike bursts out of a dark tunnel onto an elevated empty highway. The camera slowly pulls back and rises, revealing a breathtaking skyline of enormous futuristic high-rises, purple clouds and the first orange light of dawn on the horizon. Movement slows, calm and expansive, beautiful and free. Smooth, no fast cuts.",
+      "references": [],
+      "first_frame": null,
+      "take": null
+    },
+    {
+      "id": 10,
+      "song_start": 134.1,
+      "song_end": 137.0,
+      "lyric": "I love all the drama with my main and my side / I was off the truzy...",
+      "prompt": "Flashback, nightclub. Two women lock eyes with hostile glares on either side of the masked man. One steps toward him to confront him; he just smirks and walks off between them. In the background, out of focus, two men in dark clothing start moving through the crowd toward him.",
+      "references": [
+        "assets/images/Crimson Corridor Enforcers.png"
+      ],
+      "first_frame": null,
+      "take": null
+    },
+    {
+      "id": 11,
+      "song_start": 137.0,
+      "song_end": 139.9,
+      "lyric": "...in the Louie, I was vibin', vibin'",
+      "prompt": "Flashback. The masked man lounges in a velvet nightclub booth in an expensive patterned jacket, completely unbothered. The camera slowly orbits him while the crowd around him moves in distorted slow motion. The black duffel bag sits beside him; a man with a silver ring in the background notices it. The masked man looks straight into the camera.",
+      "references": [
+        "assets/images/Black Duffel Bag of Cash.png",
+        "assets/images/Crimson Corridor Enforcers.png"
+      ],
+      "first_frame": null,
+      "take": null
+    },
+    {
+      "id": 12,
+      "song_start": 139.9,
+      "song_end": 142.4,
+      "lyric": "Fightin', I don't like to comment, I be silent",
+      "prompt": "Present, dawn. The rider pulls up to a quiet scenic overlook high above the city and kills the engine. He swings the duffel bag off his back, sets it on the seat and slowly starts to unzip it. A faint glow spills out from under the cash.",
+      "references": [
+        "assets/images/Black Duffel Bag of Cash.png"
+      ],
+      "first_frame": null,
+      "take": null
+    },
+    {
+      "id": 13,
+      "song_start": 142.4,
+      "song_end": 146.5,
+      "lyric": "(last line, then the song ends ~2:26.5)",
+      "prompt": "Close-up: the masked man's phone buzzes on the motorcycle tank, screen lit with an incoming call from an unknown caller. He looks at it, then calmly taps decline. He looks out at the horizon. The image fades to black before the bag's contents are revealed.",
+      "references": [],
+      "first_frame": null,
+      "take": null
+    }
+  ]
+}

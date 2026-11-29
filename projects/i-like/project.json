@@ -1,0 +1,15 @@
+{
+  "name": "I Like",
+  "song": "assets/audio/I Like._UMmaster.m4a",
+  "description": "Short-form promo videos for the song I Like. Shot song_start/song_end values are seconds in the full master (1:44 = 104).",
+  "defaults": {
+    "model": "bytedance/seedance-2.0-mini",
+    "min_duration": 4,
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "generate_audio": false,
+    "song_fade_in": 0,
+    "style": "Cinematic stylized realism, mature and gritty, deep shadows, neon red and purple lighting, 35mm film grain, exaggerated wide-angle and occasional fisheye lenses, rebellious rockstar energy. No text, no subtitles, no logos, no watermarks.",
+    "references": []
+  }
+}

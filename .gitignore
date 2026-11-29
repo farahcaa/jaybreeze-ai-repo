@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.DS_Store
+
+# Generated video (large). Request logs in requests/ are kept.
+projects/**/clips/
+projects/**/final*.mp4
+.venv/

@@ -1,0 +1,28 @@
+{
+  "submitted_at": "2026-11-29T05:35:58.492396+00:00",
+  "shot": {
+    "id": 9,
+    "song_start": 130.4,
+    "song_end": 134.1,
+    "lyric": "got my eyes on the horizon (the hum swells)",
+    "prompt": "The hero shot. The bike bursts out of a dark tunnel onto an elevated empty highway. The camera slowly pulls back and rises, revealing a breathtaking skyline of enormous futuristic high-rises, purple clouds and the first orange light of dawn on the horizon. Movement slows, calm and expansive, beautiful and free. Smooth, no fast cuts.",
+    "references": [],
+    "first_frame": null,
+    "take": null
+  },
+  "request": {
+    "model": "bytedance/seedance-2.0-mini",
+    "prompt": "The hero shot. The bike bursts out of a dark tunnel onto an elevated empty highway. The camera slowly pulls back and rises, revealing a breathtaking skyline of enormous futuristic high-rises, purple clouds and the first orange light of dawn on the horizon. Movement slows, calm and expansive, beautiful and free. Smooth, no fast cuts.\n\nOverall concept: A masked rider with a black duffel bag full of cash escapes a motel at night and races a black superbike through a neon city. Short flashbacks to an underground nightclub hint at why two men are hunting him. Never explain it; keep the audience guessing. The rider always looks the same: anonymous young man, black face covering, oversized black leather jacket, silver chains, black gloves, glossy black full-face helmet with a reflective visor when riding, black superbike with subtle purple accents.\n\nVisual style: Cinematic stylized realism, mature and gritty, deep shadows, neon red and purple lighting, 35mm film grain, exaggerated wide-angle and occasional fisheye lenses, rebellious rockstar energy. No text, no subtitles, no logos, no watermarks.",
+    "duration": 4,
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "generate_audio": false
+  },
+  "job_id": "gen-vid-1795930558-njCmx2XaES9PppBcpBre",
+  "status": "completed",
+  "usage": {
+    "cost": 0.30555,
+    "is_byok": false
+  },
+  "generation_id": "gen-vid-1795930558-njCmx2XaES9PppBcpBre"
+}

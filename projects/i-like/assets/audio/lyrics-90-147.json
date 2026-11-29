@@ -1,0 +1,984 @@
+[
+  {
+    "start": 90.0,
+    "end": 93.66,
+    "text": "I like money, and I like hitting bitches from the back",
+    "words": [
+      {
+        "word": "I",
+        "start": 90.0,
+        "end": 90.08
+      },
+      {
+        "word": "like",
+        "start": 90.08,
+        "end": 90.5
+      },
+      {
+        "word": "money,",
+        "start": 90.5,
+        "end": 91.16
+      },
+      {
+        "word": "and",
+        "start": 91.16,
+        "end": 91.48
+      },
+      {
+        "word": "I",
+        "start": 91.48,
+        "end": 91.68
+      },
+      {
+        "word": "like",
+        "start": 91.68,
+        "end": 91.84
+      },
+      {
+        "word": "hitting",
+        "start": 91.84,
+        "end": 92.24
+      },
+      {
+        "word": "bitches",
+        "start": 92.24,
+        "end": 92.6
+      },
+      {
+        "word": "from",
+        "start": 92.6,
+        "end": 93.02
+      },
+      {
+        "word": "the",
+        "start": 93.02,
+        "end": 93.3
+      },
+      {
+        "word": "back",
+        "start": 93.3,
+        "end": 93.66
+      }
+    ]
+  },
+  {
+    "start": 93.66,
+    "end": 97.22,
+    "text": "Baby, I don't wanna talk, it ain't about the raps",
+    "words": [
+      {
+        "word": "Baby,",
+        "start": 93.66,
+        "end": 94.4
+      },
+      {
+        "word": "I",
+        "start": 94.4,
+        "end": 94.6
+      },
+      {
+        "word": "don't",
+        "start": 94.6,
+        "end": 94.96
+      },
+      {
+        "word": "wanna",
+        "start": 94.96,
+        "end": 95.26
+      },
+      {
+        "word": "talk,",
+        "start": 95.26,
+        "end": 95.6
+      },
+      {
+        "word": "it",
+        "start": 95.68,
+        "end": 95.84
+      },
+      {
+        "word": "ain't",
+        "start": 95.84,
+        "end": 96.12
+      },
+      {
+        "word": "about",
+        "start": 96.12,
+        "end": 96.4
+      },
+      {
+        "word": "the",
+        "start": 96.4,
+        "end": 96.76
+      },
+      {
+        "word": "raps",
+        "start": 96.76,
+        "end": 97.22
+      }
+    ]
+  },
+  {
+    "start": 97.22,
+    "end": 100.4,
+    "text": "Baby, this ain't funny, no, say something made me mad",
+    "words": [
+      {
+        "word": "Baby,",
+        "start": 97.22,
+        "end": 97.78
+      },
+      {
+        "word": "this",
+        "start": 97.92,
+        "end": 98.16
+      },
+      {
+        "word": "ain't",
+        "start": 98.16,
+        "end": 98.36
+      },
+      {
+        "word": "funny,",
+        "start": 98.36,
+        "end": 98.68
+      },
+      {
+        "word": "no,",
+        "start": 98.92,
+        "end": 99.06
+      },
+      {
+        "word": "say",
+        "start": 99.14,
+        "end": 99.26
+      },
+      {
+        "word": "something",
+        "start": 99.26,
+        "end": 99.6
+      },
+      {
+        "word": "made",
+        "start": 99.6,
+        "end": 99.86
+      },
+      {
+        "word": "me",
+        "start": 99.86,
+        "end": 100.24
+      },
+      {
+        "word": "mad",
+        "start": 100.24,
+        "end": 100.4
+      }
+    ]
+  },
+  {
+    "start": 100.4,
+    "end": 103.94,
+    "text": "I like money, and I like hitting bitches from the back",
+    "words": [
+      {
+        "word": "I",
+        "start": 100.4,
+        "end": 100.68
+      },
+      {
+        "word": "like",
+        "start": 100.68,
+        "end": 100.92
+      },
+      {
+        "word": "money,",
+        "start": 100.92,
+        "end": 101.52
+      },
+      {
+        "word": "and",
+        "start": 101.78,
+        "end": 101.94
+      },
+      {
+        "word": "I",
+        "start": 101.94,
+        "end": 102.18
+      },
+      {
+        "word": "like",
+        "start": 102.18,
+        "end": 102.42
+      },
+      {
+        "word": "hitting",
+        "start": 102.42,
+        "end": 102.72
+      },
+      {
+        "word": "bitches",
+        "start": 102.72,
+        "end": 103.08
+      },
+      {
+        "word": "from",
+        "start": 103.08,
+        "end": 103.44
+      },
+      {
+        "word": "the",
+        "start": 103.44,
+        "end": 103.72
+      },
+      {
+        "word": "back",
+        "start": 103.72,
+        "end": 103.94
+      }
+    ]
+  },
+  {
+    "start": 103.94,
+    "end": 107.54,
+    "text": "I like money, and I like hitting bitches from the back",
+    "words": [
+      {
+        "word": "I",
+        "start": 103.94,
+        "end": 104.08
+      },
+      {
+        "word": "like",
+        "start": 104.08,
+        "end": 104.36
+      },
+      {
+        "word": "money,",
+        "start": 104.36,
+        "end": 104.9
+      },
+      {
+        "word": "and",
+        "start": 105.26,
+        "end": 105.4
+      },
+      {
+        "word": "I",
+        "start": 105.4,
+        "end": 105.6
+      },
+      {
+        "word": "like",
+        "start": 105.6,
+        "end": 105.76
+      },
+      {
+        "word": "hitting",
+        "start": 105.76,
+        "end": 106.16
+      },
+      {
+        "word": "bitches",
+        "start": 106.16,
+        "end": 106.54
+      },
+      {
+        "word": "from",
+        "start": 106.54,
+        "end": 106.9
+      },
+      {
+        "word": "the",
+        "start": 106.9,
+        "end": 107.18
+      },
+      {
+        "word": "back",
+        "start": 107.18,
+        "end": 107.54
+      }
+    ]
+  },
+  {
+    "start": 107.54,
+    "end": 111.12,
+    "text": "I don't wanna talk, it ain't nothing about the raps",
+    "words": [
+      {
+        "word": "I",
+        "start": 107.54,
+        "end": 108.06
+      },
+      {
+        "word": "don't",
+        "start": 108.06,
+        "end": 108.46
+      },
+      {
+        "word": "wanna",
+        "start": 108.46,
+        "end": 108.74
+      },
+      {
+        "word": "talk,",
+        "start": 108.74,
+        "end": 109.08
+      },
+      {
+        "word": "it",
+        "start": 109.18,
+        "end": 109.4
+      },
+      {
+        "word": "ain't",
+        "start": 109.4,
+        "end": 109.7
+      },
+      {
+        "word": "nothing",
+        "start": 109.7,
+        "end": 110.06
+      },
+      {
+        "word": "about",
+        "start": 110.06,
+        "end": 110.3
+      },
+      {
+        "word": "the",
+        "start": 110.3,
+        "end": 110.7
+      },
+      {
+        "word": "raps",
+        "start": 110.7,
+        "end": 111.12
+      }
+    ]
+  },
+  {
+    "start": 111.12,
+    "end": 114.42,
+    "text": "Baby, this ain't funny, no, say something made me mad",
+    "words": [
+      {
+        "word": "Baby,",
+        "start": 111.12,
+        "end": 111.74
+      },
+      {
+        "word": "this",
+        "start": 111.94,
+        "end": 112.06
+      },
+      {
+        "word": "ain't",
+        "start": 112.06,
+        "end": 112.34
+      },
+      {
+        "word": "funny,",
+        "start": 112.34,
+        "end": 112.64
+      },
+      {
+        "word": "no,",
+        "start": 112.74,
+        "end": 112.94
+      },
+      {
+        "word": "say",
+        "start": 113.0,
+        "end": 113.06
+      },
+      {
+        "word": "something",
+        "start": 113.06,
+        "end": 113.52
+      },
+      {
+        "word": "made",
+        "start": 113.52,
+        "end": 113.8
+      },
+      {
+        "word": "me",
+        "start": 113.8,
+        "end": 114.12
+      },
+      {
+        "word": "mad",
+        "start": 114.12,
+        "end": 114.42
+      }
+    ]
+  },
+  {
+    "start": 114.42,
+    "end": 117.84,
+    "text": "I like money, and I like hitting bitches from the back",
+    "words": [
+      {
+        "word": "I",
+        "start": 114.42,
+        "end": 114.6
+      },
+      {
+        "word": "like",
+        "start": 114.6,
+        "end": 114.84
+      },
+      {
+        "word": "money,",
+        "start": 114.84,
+        "end": 115.32
+      },
+      {
+        "word": "and",
+        "start": 115.68,
+        "end": 115.88
+      },
+      {
+        "word": "I",
+        "start": 115.88,
+        "end": 116.06
+      },
+      {
+        "word": "like",
+        "start": 116.06,
+        "end": 116.22
+      },
+      {
+        "word": "hitting",
+        "start": 116.22,
+        "end": 116.62
+      },
+      {
+        "word": "bitches",
+        "start": 116.62,
+        "end": 117.0
+      },
+      {
+        "word": "from",
+        "start": 117.0,
+        "end": 117.34
+      },
+      {
+        "word": "the",
+        "start": 117.34,
+        "end": 117.7
+      },
+      {
+        "word": "back",
+        "start": 117.7,
+        "end": 117.84
+      }
+    ]
+  },
+  {
+    "start": 117.84,
+    "end": 121.78,
+    "text": "I like when she kill me and I'm not up on her eyelids",
+    "words": [
+      {
+        "word": "I",
+        "start": 117.84,
+        "end": 118.54
+      },
+      {
+        "word": "like",
+        "start": 118.54,
+        "end": 118.76
+      },
+      {
+        "word": "when",
+        "start": 118.76,
+        "end": 118.98
+      },
+      {
+        "word": "she",
+        "start": 118.98,
+        "end": 119.18
+      },
+      {
+        "word": "kill",
+        "start": 119.18,
+        "end": 119.42
+      },
+      {
+        "word": "me",
+        "start": 119.42,
+        "end": 119.76
+      },
+      {
+        "word": "and",
+        "start": 119.76,
+        "end": 119.96
+      },
+      {
+        "word": "I'm",
+        "start": 119.96,
+        "end": 120.3
+      },
+      {
+        "word": "not",
+        "start": 120.3,
+        "end": 120.42
+      },
+      {
+        "word": "up",
+        "start": 120.42,
+        "end": 120.68
+      },
+      {
+        "word": "on",
+        "start": 120.68,
+        "end": 120.84
+      },
+      {
+        "word": "her",
+        "start": 120.84,
+        "end": 121.14
+      },
+      {
+        "word": "eyelids",
+        "start": 121.14,
+        "end": 121.78
+      }
+    ]
+  },
+  {
+    "start": 121.78,
+    "end": 125.24,
+    "text": "I like when your bitch around me, you feel like the Sidemen",
+    "words": [
+      {
+        "word": "I",
+        "start": 121.78,
+        "end": 122.06
+      },
+      {
+        "word": "like",
+        "start": 122.06,
+        "end": 122.26
+      },
+      {
+        "word": "when",
+        "start": 122.26,
+        "end": 122.5
+      },
+      {
+        "word": "your",
+        "start": 122.5,
+        "end": 122.8
+      },
+      {
+        "word": "bitch",
+        "start": 122.8,
+        "end": 123.06
+      },
+      {
+        "word": "around",
+        "start": 123.06,
+        "end": 123.36
+      },
+      {
+        "word": "me,",
+        "start": 123.36,
+        "end": 123.64
+      },
+      {
+        "word": "you",
+        "start": 123.68,
+        "end": 123.86
+      },
+      {
+        "word": "feel",
+        "start": 123.86,
+        "end": 124.1
+      },
+      {
+        "word": "like",
+        "start": 124.1,
+        "end": 124.34
+      },
+      {
+        "word": "the",
+        "start": 124.34,
+        "end": 124.68
+      },
+      {
+        "word": "Sidemen",
+        "start": 124.68,
+        "end": 125.24
+      }
+    ]
+  },
+  {
+    "start": 125.24,
+    "end": 128.74,
+    "text": "Baby, I'm an indie, you can't crazy just where I live",
+    "words": [
+      {
+        "word": "Baby,",
+        "start": 125.24,
+        "end": 125.68
+      },
+      {
+        "word": "I'm",
+        "start": 125.76,
+        "end": 126.14
+      },
+      {
+        "word": "an",
+        "start": 126.14,
+        "end": 126.36
+      },
+      {
+        "word": "indie,",
+        "start": 126.36,
+        "end": 126.64
+      },
+      {
+        "word": "you",
+        "start": 126.84,
+        "end": 126.92
+      },
+      {
+        "word": "can't",
+        "start": 126.92,
+        "end": 127.14
+      },
+      {
+        "word": "crazy",
+        "start": 127.14,
+        "end": 127.4
+      },
+      {
+        "word": "just",
+        "start": 127.4,
+        "end": 127.74
+      },
+      {
+        "word": "where",
+        "start": 127.74,
+        "end": 128.0
+      },
+      {
+        "word": "I",
+        "start": 128.0,
+        "end": 128.52
+      },
+      {
+        "word": "live",
+        "start": 128.52,
+        "end": 128.74
+      }
+    ]
+  },
+  {
+    "start": 128.74,
+    "end": 132.06,
+    "text": "I've been chasing money, got my eyes on the horizon",
+    "words": [
+      {
+        "word": "I've",
+        "start": 128.74,
+        "end": 129.16
+      },
+      {
+        "word": "been",
+        "start": 129.16,
+        "end": 129.26
+      },
+      {
+        "word": "chasing",
+        "start": 129.26,
+        "end": 129.62
+      },
+      {
+        "word": "money,",
+        "start": 129.62,
+        "end": 130.06
+      },
+      {
+        "word": "got",
+        "start": 130.16,
+        "end": 130.38
+      },
+      {
+        "word": "my",
+        "start": 130.38,
+        "end": 130.62
+      },
+      {
+        "word": "eyes",
+        "start": 130.62,
+        "end": 130.86
+      },
+      {
+        "word": "on",
+        "start": 130.86,
+        "end": 131.14
+      },
+      {
+        "word": "the",
+        "start": 131.14,
+        "end": 131.38
+      },
+      {
+        "word": "horizon",
+        "start": 131.38,
+        "end": 132.06
+      }
+    ]
+  },
+  {
+    "start": 132.06,
+    "end": 135.72,
+    "text": "I love all the drama with my mane and my side bitch",
+    "words": [
+      {
+        "word": "I",
+        "start": 132.06,
+        "end": 132.56
+      },
+      {
+        "word": "love",
+        "start": 132.56,
+        "end": 132.78
+      },
+      {
+        "word": "all",
+        "start": 132.78,
+        "end": 133.0
+      },
+      {
+        "word": "the",
+        "start": 133.0,
+        "end": 133.26
+      },
+      {
+        "word": "drama",
+        "start": 133.26,
+        "end": 133.52
+      },
+      {
+        "word": "with",
+        "start": 133.52,
+        "end": 133.8
+      },
+      {
+        "word": "my",
+        "start": 133.8,
+        "end": 134.14
+      },
+      {
+        "word": "mane",
+        "start": 134.14,
+        "end": 134.42
+      },
+      {
+        "word": "and",
+        "start": 134.42,
+        "end": 134.7
+      },
+      {
+        "word": "my",
+        "start": 134.7,
+        "end": 135.06
+      },
+      {
+        "word": "side",
+        "start": 135.06,
+        "end": 135.4
+      },
+      {
+        "word": "bitch",
+        "start": 135.4,
+        "end": 135.72
+      }
+    ]
+  },
+  {
+    "start": 135.72,
+    "end": 139.92,
+    "text": "I was off to Closie and Barlois, I was vibin', vibin'",
+    "words": [
+      {
+        "word": "I",
+        "start": 135.72,
+        "end": 135.98
+      },
+      {
+        "word": "was",
+        "start": 135.98,
+        "end": 136.28
+      },
+      {
+        "word": "off",
+        "start": 136.28,
+        "end": 136.48
+      },
+      {
+        "word": "to",
+        "start": 136.48,
+        "end": 136.74
+      },
+      {
+        "word": "Closie",
+        "start": 136.74,
+        "end": 137.16
+      },
+      {
+        "word": "and",
+        "start": 137.16,
+        "end": 137.36
+      },
+      {
+        "word": "Barlois,",
+        "start": 137.36,
+        "end": 137.96
+      },
+      {
+        "word": "I",
+        "start": 137.96,
+        "end": 138.16
+      },
+      {
+        "word": "was",
+        "start": 138.16,
+        "end": 138.44
+      },
+      {
+        "word": "vibin',",
+        "start": 138.44,
+        "end": 139.34
+      },
+      {
+        "word": "vibin'",
+        "start": 139.34,
+        "end": 139.92
+      }
+    ]
+  },
+  {
+    "start": 140.02,
+    "end": 142.42,
+    "text": "I don't like to come in, I'll be silent",
+    "words": [
+      {
+        "word": "I",
+        "start": 140.02,
+        "end": 140.3
+      },
+      {
+        "word": "don't",
+        "start": 140.3,
+        "end": 140.56
+      },
+      {
+        "word": "like",
+        "start": 140.56,
+        "end": 140.78
+      },
+      {
+        "word": "to",
+        "start": 140.78,
+        "end": 141.02
+      },
+      {
+        "word": "come",
+        "start": 141.02,
+        "end": 141.24
+      },
+      {
+        "word": "in,",
+        "start": 141.24,
+        "end": 141.42
+      },
+      {
+        "word": "I'll",
+        "start": 141.42,
+        "end": 141.72
+      },
+      {
+        "word": "be",
+        "start": 141.72,
+        "end": 141.96
+      },
+      {
+        "word": "silent",
+        "start": 141.96,
+        "end": 142.42
+      }
+    ]
+  },
+  {
+    "start": 142.42,
+    "end": 146.02,
+    "text": "I love all my diamonds, missing rights, I'm stuck with fine shit",
+    "words": [
+      {
+        "word": "I",
+        "start": 142.42,
+        "end": 142.94
+      },
+      {
+        "word": "love",
+        "start": 142.94,
+        "end": 143.14
+      },
+      {
+        "word": "all",
+        "start": 143.14,
+        "end": 143.44
+      },
+      {
+        "word": "my",
+        "start": 143.44,
+        "end": 143.7
+      },
+      {
+        "word": "diamonds,",
+        "start": 143.7,
+        "end": 143.96
+      },
+      {
+        "word": "missing",
+        "start": 144.14,
+        "end": 144.4
+      },
+      {
+        "word": "rights,",
+        "start": 144.4,
+        "end": 144.72
+      },
+      {
+        "word": "I'm",
+        "start": 144.8,
+        "end": 144.96
+      },
+      {
+        "word": "stuck",
+        "start": 144.96,
+        "end": 145.1
+      },
+      {
+        "word": "with",
+        "start": 145.1,
+        "end": 145.52
+      },
+      {
+        "word": "fine",
+        "start": 145.52,
+        "end": 145.78
+      },
+      {
+        "word": "shit",
+        "start": 145.78,
+        "end": 146.02
+      }
+    ]
+  }
+]

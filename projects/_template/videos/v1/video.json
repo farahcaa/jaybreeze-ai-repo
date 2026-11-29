@@ -1,0 +1,17 @@
+{
+  "title": "v1",
+  "concept": "The idea for this version of the video.",
+  "defaults": {},
+  "references": [],
+  "shots": [
+    {
+      "id": 1,
+      "song_start": 0,
+      "song_end": 5,
+      "prompt": "What happens during this part of the song.",
+      "first_frame": null,
+      "references": [],
+      "take": null
+    }
+  ]
+}

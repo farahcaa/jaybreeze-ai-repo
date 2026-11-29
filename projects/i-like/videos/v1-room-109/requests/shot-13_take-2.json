@@ -1,0 +1,28 @@
+{
+  "submitted_at": "2026-11-29T05:36:49.580869+00:00",
+  "shot": {
+    "id": 13,
+    "song_start": 142.4,
+    "song_end": 146.5,
+    "lyric": "(last line, then the song ends ~2:26.5)",
+    "prompt": "Close-up: the masked man's phone buzzes on the motorcycle tank, screen lit with an incoming call from an unknown caller. He looks at it, then calmly taps decline. He looks out at the horizon. The image fades to black before the bag's contents are revealed.",
+    "references": [],
+    "first_frame": null,
+    "take": null
+  },
+  "request": {
+    "model": "bytedance/seedance-2.0-mini",
+    "prompt": "Close-up: the masked man's phone buzzes on the motorcycle tank, screen lit with an incoming call from an unknown caller. He looks at it, then calmly taps decline. He looks out at the horizon. The image fades to black before the bag's contents are revealed.\n\nOverall concept: A masked rider with a black duffel bag full of cash escapes a motel at night and races a black superbike through a neon city. Short flashbacks to an underground nightclub hint at why two men are hunting him. Never explain it; keep the audience guessing. The rider always looks the same: anonymous young man, black face covering, oversized black leather jacket, silver chains, black gloves, glossy black full-face helmet with a reflective visor when riding, black superbike with subtle purple accents.\n\nVisual style: Cinematic stylized realism, mature and gritty, deep shadows, neon red and purple lighting, 35mm film grain, exaggerated wide-angle and occasional fisheye lenses, rebellious rockstar energy. No text, no subtitles, no logos, no watermarks.",
+    "duration": 5,
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "generate_audio": false
+  },
+  "job_id": "gen-vid-1795930609-L9rHyvw70ALrtLIK5kfy",
+  "status": "completed",
+  "usage": {
+    "cost": 0.38115,
+    "is_byok": false
+  },
+  "generation_id": "gen-vid-1795930609-L9rHyvw70ALrtLIK5kfy"
+}

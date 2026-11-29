@@ -1,0 +1,22 @@
+{
+  "submitted_at": "2026-11-29T05:33:08.676714+00:00",
+  "shot": {
+    "id": 6,
+    "song_start": 121.8,
+    "song_end": 123.6,
+    "lyric": "I like when your bitch around me...",
+    "prompt": "Flashback. Underground luxury nightclub drenched in red and purple light, packed crowd moving. The masked man (black face covering, leather jacket, silver chains) stands relaxed and in control in the middle of the floor. A stunning woman beside him leans in close, clearly into him. Slow push-in, slightly dreamlike.",
+    "references": [],
+    "first_frame": null,
+    "take": null
+  },
+  "request": {
+    "model": "bytedance/seedance-2.0-mini",
+    "prompt": "Flashback. Underground luxury nightclub drenched in red and purple light, packed crowd moving. The masked man (black face covering, leather jacket, silver chains) stands relaxed and in control in the middle of the floor. A stunning woman beside him leans in close, clearly into him. Slow push-in, slightly dreamlike.\n\nOverall concept: A masked rider with a black duffel bag full of cash escapes a motel at night and races a black superbike through a neon city. Short flashbacks to an underground nightclub hint at why two men are hunting him. Never explain it; keep the audience guessing. The rider always looks the same: anonymous young man, black face covering, oversized black leather jacket, silver chains, black gloves, glossy black full-face helmet with a reflective visor when riding, black superbike with subtle purple accents.\n\nVisual style: Cinematic stylized realism, mature and gritty, deep shadows, neon red and purple lighting, 35mm film grain, exaggerated wide-angle and occasional fisheye lenses, rebellious rockstar energy. No text, no subtitles, no logos, no watermarks.",
+    "duration": 4,
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "generate_audio": false
+  },
+  "error": "HTTP 402 from POST https://openrouter.ai/api/v1/videos: {\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\":\"Retry after your in-flight requests settle (see the Retry-After header). Adding credits at https://openrouter.ai/settings/credits raises your in-flight budget, up to a capped ceiling.\",\"headers\":{\"Retry-After\":\"120\"}}}}"
+}

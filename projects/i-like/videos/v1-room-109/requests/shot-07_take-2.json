@@ -1,0 +1,38 @@
+{
+  "submitted_at": "2026-11-29T05:35:34.595761+00:00",
+  "shot": {
+    "id": 7,
+    "song_start": 123.6,
+    "song_end": 125.3,
+    "lyric": "...you feel like the side man",
+    "prompt": "Extreme close-up of a man's eyes across the nightclub, half his face in shadow, staring with jealousy. He gives a subtle nod to someone off-screen. Cut low to his hand on the bar: the same chunky silver ring. Red and purple club light.",
+    "references": [
+      "assets/images/Crimson Corridor Enforcers.png"
+    ],
+    "first_frame": null,
+    "take": null
+  },
+  "request": {
+    "model": "bytedance/seedance-2.0-mini",
+    "prompt": "Extreme close-up of a man's eyes across the nightclub, half his face in shadow, staring with jealousy. He gives a subtle nod to someone off-screen. Cut low to his hand on the bar: the same chunky silver ring. Red and purple club light.\n\nOverall concept: A masked rider with a black duffel bag full of cash escapes a motel at night and races a black superbike through a neon city. Short flashbacks to an underground nightclub hint at why two men are hunting him. Never explain it; keep the audience guessing. The rider always looks the same: anonymous young man, black face covering, oversized black leather jacket, silver chains, black gloves, glossy black full-face helmet with a reflective visor when riding, black superbike with subtle purple accents.\n\nVisual style: Cinematic stylized realism, mature and gritty, deep shadows, neon red and purple lighting, 35mm film grain, exaggerated wide-angle and occasional fisheye lenses, rebellious rockstar energy. No text, no subtitles, no logos, no watermarks.",
+    "duration": 4,
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "generate_audio": false,
+    "input_references": [
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "<base64 image, 2220862 chars>"
+        }
+      }
+    ]
+  },
+  "job_id": "gen-vid-1795930535-NvF3guyeXMC0yr4Dill2",
+  "status": "completed",
+  "usage": {
+    "cost": 0.30555,
+    "is_byok": false
+  },
+  "generation_id": "gen-vid-1795930535-NvF3guyeXMC0yr4Dill2"
+}

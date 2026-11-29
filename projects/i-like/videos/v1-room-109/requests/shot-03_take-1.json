@@ -1,0 +1,30 @@
+{
+  "submitted_at": "2026-11-29T05:32:52.225674+00:00",
+  "shot": {
+    "id": 3,
+    "song_start": 113.6,
+    "song_end": 114.4,
+    "lyric": "(intro - into the drop)",
+    "prompt": "Inside the motel room: the masked man snatches a glossy black full-face motorcycle helmet off the bedside table and turns toward an open window, curtains blowing, red and blue police-style light sweeping the wall. Quick whip-pan. Sound: helmet scraping off the table, then a motorcycle engine firing up. No music, no voices.",
+    "generate_audio": true,
+    "keep_audio": true,
+    "references": [],
+    "first_frame": null,
+    "take": null
+  },
+  "request": {
+    "model": "bytedance/seedance-2.0-mini",
+    "prompt": "Inside the motel room: the masked man snatches a glossy black full-face motorcycle helmet off the bedside table and turns toward an open window, curtains blowing, red and blue police-style light sweeping the wall. Quick whip-pan. Sound: helmet scraping off the table, then a motorcycle engine firing up. No music, no voices.\n\nOverall concept: A masked rider with a black duffel bag full of cash escapes a motel at night and races a black superbike through a neon city. Short flashbacks to an underground nightclub hint at why two men are hunting him. Never explain it; keep the audience guessing. The rider always looks the same: anonymous young man, black face covering, oversized black leather jacket, silver chains, black gloves, glossy black full-face helmet with a reflective visor when riding, black superbike with subtle purple accents.\n\nVisual style: Cinematic stylized realism, mature and gritty, deep shadows, neon red and purple lighting, 35mm film grain, exaggerated wide-angle and occasional fisheye lenses, rebellious rockstar energy. No text, no subtitles, no logos, no watermarks.",
+    "duration": 4,
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "generate_audio": true
+  },
+  "job_id": "gen-vid-1795930372-4OuPRyazqmcMX4fNrZ1v",
+  "status": "completed",
+  "usage": {
+    "cost": 0.30555,
+    "is_byok": false
+  },
+  "generation_id": "gen-vid-1795930372-4OuPRyazqmcMX4fNrZ1v"
+}
